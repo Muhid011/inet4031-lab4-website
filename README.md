@@ -1,16 +1,27 @@
-# INET4031 - Module 6 - Working with Remote Systems
+# inet4031-lab4-website
 
-## Instructions, files, code for Lab 6.
+This repository contains the completed Lab 4 assignment for INET4031.
 
-What if you aren't nearby the computer you need to work on?
+The purpose of this lab is to demonstrate basic HTML and JavaScript by creating a interactive webpage. The page allows users to turn a light bulb image on and off using JavaScript buttons that change the image source dynamically.
 
-Up until this point, our Lab activities have been accomplished by doing them on our laptops.
+## Features
 
-In this activity we explore the concept of "servers."  Which typically aren't located where we are.
+- Interactive light bulb image controlled by JavaScript
+- Personalized content including student name
+- Custom background color and descriptive text
+- Clean and readable HTML formatting
 
-We have to connect to them remotely
+## Files Included
 
-This Lab explores that concept.
+- `webpagewithjs.html`: Main HTML file with JavaScript functionality
+- `pic_bulboff.gif`: Image of the light bulb turned off
+- `pic_bulbon.gif`: Image of the light bulb turned on
+- `README.md`: This file, describing the purpose and contents of the repository
+
+## Author
+
+Hamza — INET4031 Student
+
 
 
 
