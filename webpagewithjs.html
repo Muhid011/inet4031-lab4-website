@@ -1,37 +1,22 @@
-<<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-  <title>Hamza's Light Switch Demo</title>
+  <title>Hamza's JavaScript Demo</title>
   <style>
     body {
-      background-color: #f0f8ff; /* Light blue background */
+      background-color: #008000; /* green */
       font-family: Arial, sans-serif;
       text-align: center;
       padding-top: 50px;
     }
-    h2 {
-      color: #333;
-    }
-    button {
-      margin: 10px;
-      padding: 10px 20px;
-      font-size: 16px;
-    }
   </style>
 </head>
 <body>
-
-  <h2>Hamza's Interactive Light Bulb Page</h2>
-
-  <p>This page uses JavaScript to change the image source and simulate turning a light bulb on and off.</p>
-
-  <button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Turn on the light</button>
-
+  <h1>Hamza interactive light switch</h1>
+  <p>This page demonstrates how JavaScript can turn a light bulb on and off.</p>
+  <img id="bulb" src="pic_bulboff.gif" alt="Light Bulb">
   <br><br>
-  <img id="myImage" src="pic_bulboff.gif" style="width:100px">
-
-  <br><br>
-  <button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Turn off the light</button>
-
+  <button onclick="document.getElementById('bulb').src='pic_bulbon.gif'">Turn On</button>
+  <button onclick="document.getElementById('bulb').src='pic_bulboff.gif'">Turn Off</button>
 </body>
 </html>
